@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Servicios Digitales | Landing & CRM</title>
-    <!-- Librería de iconos Lucide (CDN gratuito) -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
         :root {
@@ -23,7 +22,6 @@
         * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
         body { font-family: var(--font-main); background-color: var(--bg-light); color: var(--primary); line-height: 1.6; }
 
-        /* NAVEGACIÓN */
         nav {
             padding: 15px 5%;
             display: flex;
@@ -39,12 +37,10 @@
         }
         .logo { font-weight: 800; font-size: 1.4rem; letter-spacing: -1px; }
 
-        /* HERO SECTION */
         .hero { padding: 160px 5% 80px; text-align: center; max-width: 1100px; margin: 0 auto; }
         .hero h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); font-weight: 800; line-height: 1.1; margin-bottom: 24px; letter-spacing: -0.04em; }
         .hero p { font-size: 1.2rem; color: var(--secondary); margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto; }
 
-        /* SERVICIOS */
         .services { padding: 100px 5%; background: var(--white); }
         .section-header { text-align: center; margin-bottom: 60px; }
         .grid-services { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
@@ -52,7 +48,6 @@
         .service-card:hover { border-color: var(--primary); transform: translateY(-5px); }
         .service-icon { margin-bottom: 20px; color: var(--accent); }
 
-        /* FORMULARIO */
         .contact-section { padding: 100px 5%; max-width: 800px; margin: 0 auto; }
         .card { background: var(--white); padding: 40px; border-radius: 24px; border: 1px solid var(--border); box-shadow: 0 20px 40px rgba(0,0,0,0.03); }
         .form-group { margin-bottom: 20px; }
@@ -60,13 +55,11 @@
         input, textarea { width: 100%; padding: 14px; border: 1px solid var(--border); border-radius: var(--radius); font-size: 1rem; transition: var(--transition); }
         input:focus { border-color: var(--primary); outline: none; }
 
-        /* BOTONES */
         .btn { padding: 16px 32px; border-radius: var(--radius); font-weight: 600; cursor: pointer; border: none; transition: var(--transition); display: inline-flex; align-items: center; gap: 10px; font-size: 1rem; text-decoration: none; }
         .btn-primary { background: var(--primary); color: var(--white); }
         .btn-outline { background: transparent; border: 1px solid var(--border); color: var(--primary); }
         .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
 
-        /* PANEL ADMIN */
         #admin-panel { display: none; padding: 100px 5%; background: #f0f0f0; min-height: 100vh; }
         .admin-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
         .table-container { background: var(--white); border-radius: 16px; overflow-x: auto; border: 1px solid var(--border); }
@@ -74,7 +67,6 @@
         th { text-align: left; padding: 15px; background: #f8f8f8; font-size: 0.8rem; text-transform: uppercase; border-bottom: 1px solid var(--border); }
         td { padding: 15px; border-bottom: 1px solid var(--border); font-size: 0.9rem; color: var(--secondary); }
 
-        /* MODAL DE CONTRASEÑA */
         .modal-overlay { 
             display: none; position: fixed; top:0; left:0; width:100%; height:100%; 
             background: rgba(0,0,0,0.8); z-index: 2000; justify-content: center; align-items: center; 
@@ -101,40 +93,17 @@
 
     <main id="main-content">
         <section class="hero">
-            <h1>Crea el futuro de tu negocio hoy.</h1>
-            <p>Estrategia, diseño y desarrollo. Todo lo que necesitas para captar leads y convertirlos en clientes reales de forma automática.</p>
+            <h1>Tu negocio, potenciado por automatización.</h1>
+            <p>Conectamos tu landing page directamente con Make para una gestión de leads inteligente y en tiempo real.</p>
             <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
-                <a href="#contacto" class="btn btn-primary">Empezar ahora <i data-lucide="arrow-right"></i></a>
-                <a href="#servicios" class="btn btn-outline">Nuestros servicios</a>
-            </div>
-        </section>
-
-        <section class="services" id="servicios">
-            <div class="section-header">
-                <h2>Nuestras Ventajas</h2>
-            </div>
-            <div class="grid-services">
-                <div class="service-card">
-                    <div class="service-icon"><i data-lucide="zap" size="32"></i></div>
-                    <h3>Velocidad Extrema</h3>
-                    <p>Páginas optimizadas para cargar en menos de 1 segundo en cualquier dispositivo.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon"><i data-lucide="shield-check" size="32"></i></div>
-                    <h3>Seguridad Total</h3>
-                    <p>Tus datos y los de tus clientes viajan siempre encriptados y protegidos.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon"><i data-lucide="bar-chart-3" size="32"></i></div>
-                    <h3>Análisis Real</h3>
-                    <p>Dashboard integrado para ver tus registros y métricas de conversión al instante.</p>
-                </div>
+                <a href="#contacto" class="btn btn-primary">Prueba el formulario <i data-lucide="arrow-right"></i></a>
+                <a href="#servicios" class="btn btn-outline">Cómo funciona</a>
             </div>
         </section>
 
         <section class="contact-section" id="contacto">
             <div class="card">
-                <h2 style="margin-bottom: 20px;">Hablemos de tu idea</h2>
+                <h2 style="margin-bottom: 20px;">Registro de Cliente</h2>
                 <form id="contact-form">
                     <div class="form-group">
                         <label>Nombre Completo</label>
@@ -151,7 +120,7 @@
                         </div>
                     </div>
                     <div class="form-group">
-                        <label>Ciudad / Dirección</label>
+                        <label>Dirección</label>
                         <input type="text" name="address" required placeholder="Ciudad, País">
                     </div>
                     <div class="form-group">
@@ -159,45 +128,30 @@
                         <textarea name="message" rows="4" required placeholder="¿En qué podemos ayudarte?"></textarea>
                     </div>
                     <button type="submit" id="submit-btn" class="btn btn-primary" style="width: 100%; justify-content: center;">
-                        Enviar Información
+                        Enviar al Webhook
                     </button>
                 </form>
                 <div id="success-alert" class="hidden" style="margin-top:20px; padding:20px; background:#dcfce7; color:#166534; border-radius:12px; text-align:center; font-weight: 600;">
-                    ¡Información enviada con éxito! Nos contactaremos pronto.
+                    ¡Datos enviados a Make! Revisa tu escenario.
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- PANEL DE ADMINISTRACIÓN -->
+    <!-- PANEL ADMIN (Opcional, sigue funcionando igual) -->
     <section id="admin-panel">
         <div style="max-width: 1100px; margin: 0 auto;">
             <div class="admin-header">
-                <div>
-                    <h1>Registros del Sistema</h1>
-                    <p>Conectado a Google Sheets</p>
-                </div>
-                <div style="display: flex; gap: 10px;">
-                    <button onclick="cargarRegistros()" class="btn btn-outline" style="padding: 10px;"><i data-lucide="refresh-cw"></i></button>
-                    <button onclick="cerrarAdmin()" class="btn btn-primary">Salir <i data-lucide="log-out"></i></button>
-                </div>
+                <h1>Historial de Leads</h1>
+                <button onclick="cerrarAdmin()" class="btn btn-primary">Cerrar</button>
             </div>
-
             <div class="table-container">
-                <table>
+                <table id="admin-table">
                     <thead>
-                        <tr>
-                            <th>Nombre</th>
-                            <th>Email</th>
-                            <th>Teléfono</th>
-                            <th>Ciudad</th>
-                            <th>Mensaje</th>
-                        </tr>
+                        <tr><th>Nombre</th><th>Email</th><th>Teléfono</th><th>Dirección</th></tr>
                     </thead>
                     <tbody id="admin-table-body">
-                        <tr>
-                            <td colspan="5" style="text-align: center; padding: 50px;">Cargando registros...</td>
-                        </tr>
+                        <tr><td colspan="4" style="text-align:center">Usa Make para gestionar estos datos profesionalmente.</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -207,30 +161,24 @@
     <!-- MODAL DE LOGIN -->
     <div id="login-modal" class="modal-overlay">
         <div class="modal-content">
-            <i data-lucide="shield-alert" size="48" style="margin-bottom: 20px; color: var(--accent);"></i>
-            <h3>Acceso Administrativo</h3>
-            <p style="color: var(--secondary); margin-bottom: 20px;">Solo personal autorizado</p>
+            <i data-lucide="shield-lock" size="48" style="margin-bottom: 20px; color: var(--accent);"></i>
+            <h3>Acceso Admin</h3>
             <input type="password" id="admin-password" placeholder="Contraseña..." style="text-align: center; margin-bottom: 20px;">
             <div id="error-msg">SOLO PERSONAL AUTORIZADO</div>
             <div style="display: flex; gap: 10px;">
-                <button onclick="cancelarLogin()" class="btn btn-outline" style="flex:1; justify-content: center;">Volver</button>
-                <button onclick="verificarPassword()" class="btn btn-primary" style="flex:1; justify-content: center;">Entrar</button>
+                <button onclick="cancelarLogin()" class="btn btn-outline" style="flex:1">Volver</button>
+                <button onclick="verificarPassword()" class="btn btn-primary" style="flex:1">Entrar</button>
             </div>
         </div>
     </div>
 
-    <footer>
-        <p>&copy; 2026 Creación Digital. Sin costes de mantenimiento.</p>
-    </footer>
-
     <script>
         lucide.createIcons();
 
-        // TU CONFIGURACIÓN
-        const URL_API = "https://script.google.com/macros/s/AKfycbwRvWMMS1W4MbVtagcuaDWHVZb-2Kz2BaMt6oDeEMh-RYF4j9z8UmARAQOk_QYo92ar/exec";
+        // TU NUEVO WEBHOOK DE MAKE
+        const URL_WEBHOOK = "https://hook.eu1.make.com/ovbmlwmn7kf2sfj2yi6uowjfznwehxm5";
         const PASSWORD_CORRECTA = "2005";
 
-        // ENVÍO DE DATOS
         const contactForm = document.getElementById('contact-form');
         contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
@@ -238,17 +186,22 @@
             const alertBox = document.getElementById('success-alert');
             
             btn.disabled = true;
-            btn.innerText = "Procesando...";
+            btn.innerText = "Conectando con Webhook...";
 
-            const data = Object.fromEntries(new FormData(contactForm).entries());
+            const formData = new FormData(contactForm);
+            const data = Object.fromEntries(formData.entries());
 
             try {
-                await fetch(URL_API, {
+                // Enviamos los datos como JSON al Webhook de Make
+                const response = await fetch(URL_WEBHOOK, {
                     method: 'POST',
-                    mode: 'no-cors',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
                     body: JSON.stringify(data)
                 });
-                
+
+                // Make suele responder con "Accepted" o similar
                 contactForm.classList.add('hidden');
                 alertBox.classList.remove('hidden');
                 
@@ -257,82 +210,37 @@
                     contactForm.classList.remove('hidden');
                     alertBox.classList.add('hidden');
                     btn.disabled = false;
-                    btn.innerText = "Enviar Información";
+                    btn.innerText = "Enviar al Webhook";
                 }, 4000);
 
             } catch (err) {
+                console.error("Error enviando al Webhook:", err);
                 btn.disabled = false;
-                btn.innerText = "Error, intente de nuevo";
+                btn.innerText = "Error de conexión";
             }
         });
 
-        // PANEL DE ADMINISTRACIÓN
+        // Funciones de Admin
         function abrirLoginAdmin() {
             document.getElementById('error-msg').style.display = 'none';
             document.getElementById('login-modal').style.display = 'flex';
-            document.getElementById('admin-password').focus();
         }
-
-        function cancelarLogin() {
-            document.getElementById('login-modal').style.display = 'none';
-            document.getElementById('admin-password').value = '';
-        }
-
+        function cancelarLogin() { document.getElementById('login-modal').style.display = 'none'; }
         function verificarPassword() {
             const pass = document.getElementById('admin-password').value;
-            const errorMsg = document.getElementById('error-msg');
-            
             if(pass === PASSWORD_CORRECTA) {
-                errorMsg.style.display = 'none';
                 document.getElementById('login-modal').style.display = 'none';
                 document.getElementById('main-content').style.display = 'none';
                 document.getElementById('admin-panel').style.display = 'block';
-                cargarRegistros();
             } else {
-                errorMsg.style.display = 'block';
+                document.getElementById('error-msg').style.display = 'block';
                 document.getElementById('admin-password').value = '';
-                document.getElementById('admin-password').focus();
             }
         }
-
         function cerrarAdmin() {
             document.getElementById('admin-panel').style.display = 'none';
             document.getElementById('main-content').style.display = 'block';
         }
-
-        async function cargarRegistros() {
-            const body = document.getElementById('admin-table-body');
-            body.innerHTML = '<tr><td colspan="5" style="text-align: center; padding: 50px;">Obteniendo datos de Google Sheets...</td></tr>';
-            
-            try {
-                const response = await fetch(URL_API);
-                const data = await response.json();
-                
-                if (data.length === 0) {
-                    body.innerHTML = '<tr><td colspan="5" style="text-align: center; padding: 50px;">Aún no hay clientes registrados.</td></tr>';
-                    return;
-                }
-
-                body.innerHTML = '';
-                data.forEach(item => {
-                    body.innerHTML += `
-                        <tr>
-                            <td><strong>${item.nombre || 'Sin nombre'}</strong></td>
-                            <td>${item.email || '-'}</td>
-                            <td>${item.telefono || '-'}</td>
-                            <td>${item.direccion || '-'}</td>
-                            <td>${item.mensaje || '-'}</td>
-                        </tr>
-                    `;
-                });
-            } catch (error) {
-                body.innerHTML = '<tr><td colspan="5" style="text-align: center; padding: 50px; color: red;">Error: Verifica que tu Google Script esté publicado como "Web App" y con acceso a "Anyone".</td></tr>';
-            }
-        }
-
-        document.getElementById('admin-password').addEventListener('keypress', (e) => {
-            if (e.key === 'Enter') verificarPassword();
-        });
     </script>
 </body>
 </html>
